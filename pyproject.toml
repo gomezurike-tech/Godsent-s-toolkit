@@ -1,0 +1,23 @@
+[project]
+name = "godsent-omezurike-toolkit"
+version = "0.1.0"
+description = "Godsent Omezurike Toolkit — a modular security toolkit CLI"
+authors = [{ name = "Omezurike Chimbeoso Godsent" }]
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.1",
+    "rich>=13.0",
+    "pyyaml>=6.0",
+    "requests>=2.31",
+    "phonenumbers>=8.13",
+]
+
+[project.scripts]
+got = "godsent_toolkit.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["godsent_toolkit*"]
