@@ -88,6 +88,7 @@ Config
 Defaults live in `config.py`. Override them in `~/.godsent_toolkit/config.yaml`
 (user-wide) or `./godsent_toolkit.yaml` (per-project), e.g.:
 ```yaml
+i'll add more things soon
 general:
   output_format: json
 phishing:
